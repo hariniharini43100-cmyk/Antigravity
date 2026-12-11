@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # IntraSocial - LAN Internal Social Media Platform
 
 IntraSocial is a self-hosted, LAN-based internal social media and encrypted messaging platform built with Python.
@@ -61,3 +62,7 @@ uv run pytest -v
 | `admin` | `Admin@1234` | admin | Operations |
 | `alice` | `Alice@1234` | member | Engineering |
 | `bob` | `Bob@1234` | member | Security |
+=======
+# Antigravity
+My Antigravity
+>>>>>>> 8624e3b0b2bd3b310c4406327a72a7cb30bba01d
